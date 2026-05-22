@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+data/*.csv
+out/
+.idea/
+.vscode/
